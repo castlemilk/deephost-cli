@@ -32,7 +32,9 @@ deephost --help
 deephost docs
 ```
 
-`deephost docs registry` prints the registry guide as Markdown, even offline. To try a local project, start a handler (`deephost docs development`). For a hosted workflow, deploy an image (`deephost docs cli`) or run a private job (`deephost docs jobs`).
+`deephost docs registry` prints the registry guide as Markdown, even offline. Each binary includes the guides available when it was built. Use the [online index](/llms.txt) for pages added since your release.
+
+To try a local project, start a handler (`deephost docs development`). For a hosted workflow, deploy an image (`deephost docs cli`) or run a private job (`deephost docs jobs`). To work from chat, connect your assistant (`deephost docs mcp`) and choose a DeepHost skill (`deephost docs skills`).
 
 ## Update or pin a version
 
@@ -45,3 +47,9 @@ curl -fsSL https://github.com/castlemilk/deephost-cli/releases/latest/download/i
 ```
 
 If another program already owns the destination named `deephost`, select a separate directory. This is useful if you also run the DeepHost operator CLI. The installer prints the PATH entry for whichever directory you choose. The [public releases](https://github.com/castlemilk/deephost-cli/releases) include binaries, the installer and SHA256SUMS.
+
+## Find the source for a release
+
+Run `deephost version` and find the matching `cli-vVERSION` tag on the [public releases page](https://github.com/castlemilk/deephost-cli/releases). Starting with the release after 0.6.1, each release includes a `release.json` file with the exact source commit and links to both GitHub Releases. Opening the source link requires access to the private repository.
+
+The default installer follows the latest stable version. To try a release candidate, use its full version, including the `-rc.N` suffix, with `--version`.
