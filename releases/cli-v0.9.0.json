@@ -1,0 +1,8 @@
+{
+  "version": "0.9.0",
+  "tag": "cli-v0.9.0",
+  "source_repository": "castlemilk/deephost",
+  "source_commit": "db215617c25a176f2c96f6cf2dc25e9894490402",
+  "source_release": "https://github.com/castlemilk/deephost/releases/tag/cli-v0.9.0",
+  "public_release": "https://github.com/castlemilk/deephost-cli/releases/tag/cli-v0.9.0"
+}
